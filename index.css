@@ -1,0 +1,357 @@
+
+        * {
+            
+            box-sizing: border-box;
+        }
+
+    
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: rgb(57, 56, 56);
+            background-color: white;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            z-index: 100;
+        }
+
+        header .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: white;
+        }
+
+        nav ul {
+            display: flex;
+            align-items: center;
+        }
+
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+
+        nav ul li a {
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        nav ul li a:hover {
+            color: rgb(9, 172, 237);
+        }
+
+        .search-cart {
+            display: flex;
+            align-items: center;
+        }
+
+        .search-cart input {
+            padding: 0.5rem;
+            border-radius: 3px;
+            margin-right: 1rem;
+            width: 200px;
+        }
+
+        .search-cart .cart {
+            color: white;
+            font-size: 1.2rem;
+            margin-left: 1rem;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero {
+            background: linear-gradient(to right, rgb(5, 178, 246), rgb(92, 92, 231));
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        .hero .cta-button {
+            background-color: white;
+            color: rgb(7, 176, 243);
+            padding: 1rem 2rem;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .hero .cta-button:hover {
+            background-color: white;
+        }
+
+        .categories {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .category {
+            text-align: center;
+            margin: 1rem;
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .category img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+            cursor: pointer;
+        }
+
+        .category a {
+            color: rgb(5, 169, 23);
+            font-weight: bold;
+        }
+
+        .featured {
+            margin-bottom: 2rem;
+        }
+
+        .featured h2 {
+            text-align: center;
+            margin-bottom: 1rem;
+            font-size: 2rem;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .product {
+            background-color: white;
+            border: 1px solid white;
+            padding: 1.5rem;
+            text-align: center;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product img {
+            max-width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-bottom: 1rem;
+            cursor: pointer;
+        }
+
+        .product h3 {
+            margin: 1rem 0;
+            font-size: 1.2rem;
+        }
+
+        .product p {
+            margin-bottom: 1rem;
+            color: #666;
+        }
+
+        .product .price {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: rgb(0, 161, 224);
+        }
+
+        .product button {
+            background-color: rgb(15, 143, 228);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            cursor: pointer;
+            border-radius: 5px;
+            margin-top: 1rem;
+            display: inline-block;
+        }
+
+        .product button:hover {
+            background-color: rgb(44, 129, 220);
+        }
+
+        .newsletter {
+            background-color: white;
+            padding: 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .newsletter h2 {
+            margin-bottom: 1rem;
+        }
+
+        .newsletter input {
+            padding: 0.5rem;
+            width: 300px;
+            margin-right: 1rem;
+            border: 1px solid white;
+            border-radius: 3px;
+        }
+
+        .newsletter button {
+            padding: 0.5rem 1rem;
+            background-color: rgb(41, 116, 187);
+            color: white;
+            border-radius: 3px;
+            cursor: pointer;
+        }
+
+        .newsletter button:hover {
+            background-color: rgb(35, 110, 185);
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 200px;
+            margin-bottom: 1rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section ul li a {
+            color: white;
+        }
+
+        .footer-section ul li a:hover {
+            color: white;
+        }
+
+        .social-media {
+            display: flex;
+            margin-top: 1rem;
+        }
+
+        .social-media a {
+            color: #ccc;
+            margin-right: 1rem;
+        }
+
+        .social-media a:hover {
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                padding: 1rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                margin-top: 1rem;
+            }
+
+            nav ul li {
+                margin: 0.5rem 0;
+            }
+
+            .search-cart {
+                margin-top: 1rem;
+            }
+
+            .hero {
+                padding: 2rem 1rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .categories {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .products {
+                grid-template-columns: 1fr;
+            }
+
+            .newsletter input {
+                width: 200px;
+            }
+
+            .footer-content {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            main {
+                padding: 1rem;
+            }
+
+            .hero {
+                padding: 1rem;
+            }
+
+            .product {
+                padding: 1rem;
+            }
+
+            footer {
+                padding: 1rem;
+            }
+
+            .newsletter {
+                padding: 1rem;
+            }
+
+            .newsletter input {
+                width: 150px;
+            }
+        }
